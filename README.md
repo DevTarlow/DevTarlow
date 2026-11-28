@@ -21,6 +21,7 @@ Newer to Github and building in public but I'm trying to share, learn, adopt, an
 
 **The studio where ideas become reality [Moss AI Studio](https://mossaistudio.com)** · Portland, OR
 
+- **[Moss Photo Studio](https://mossphotostudio.com/)** - Studio product photos for shops and makers. Restage a photo, edit, generate photos, describe a scene, or build a full listing set from one picture.
 - **[X Buddy](https://github.com/DevTarlow/xbuddy)** - Chrome Extension for Keyword highlights, negative filtering, and AI reply drafts for X, powered by a local AI model running on your own machine.
 - **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** - A local desktop agent with spaces and bots: it reads and writes your files, remembers what matters, and runs scheduled jobs with the app closed. One local model handles text, pictures and speech.
 - **[Handmade Checker](https://handmadechecker.com)** - free Chrome extension that spots AI-generated listings on Etsy.
