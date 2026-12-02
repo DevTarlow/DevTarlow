@@ -42,7 +42,7 @@ const tarlow = {
 
 | Project | What it does | Stack / Home |
 | :--- | :--- | :--- |
-| **[Moss AI Studio](https://mossaistudio.com/)** | Indie AI studio building focused tools for makers and small teams. Shipping since 2014. | `Web Site` |
+| **[Moss AI Studio](https://mossaistudio.com/)** | Solo AI studio building focused tools for makers and small teams. Shipping since 2014. | `Web Site` |
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
 | **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Desktop AI assistant (Linux) where specialist bots share a folder and hand work to each other — with persistent memory, scheduled jobs, and Recall search on local models. | `Desktop · TypeScript` |
 | **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by a local LLM on your own machine. | `Extension · Local AI` |
