@@ -42,10 +42,11 @@ const tarlow = {
 
 | Project | What it does | Stack / Home |
 | :--- | :--- | :--- |
+| **[Moss AI Studio](https://mossaistudio.com/)** | Indie AI studio building focused tools for makers and small teams. Shipping since 2014. | `Web Site` |
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
 | **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Desktop AI assistant (Linux) where specialist bots share a folder and hand work to each other — with persistent memory, scheduled jobs, and Recall search on local models. | `Desktop · TypeScript` |
 | **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by a local LLM on your own machine. | `Extension · Local AI` |
-| **[Handmade Checker](https://handmadechecker.com)** | Free Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Web Store` |
+| **[Handmade Checker](https://handmadechecker.com)** | Free Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
 
 ---
 
@@ -64,6 +65,7 @@ Sharp little quality-of-life tools for living inside AI coding harnesses every d
 
 * 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** — Tiny GNOME Shell extension putting clean, clickable workspace boxes in your top bar.
 * 💸 **[price-track-buddy](https://github.com/DevTarlow/price-track-buddy)** — Floating GNOME Shell panel tracking API balances & spend across DeepSeek, OpenRouter, and custom endpoints.
+* ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** — Private, air-gapped desktop journal built on SQLite and OpenBMB MiniCPM (V 4.7, OCR 1.0, Jev). Self-healing handwriting OCR, grounded past-entry links, and zero cloud or telemetry.
 
 ---
 
