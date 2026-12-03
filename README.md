@@ -63,6 +63,7 @@ Sharp little quality-of-life tools for living inside AI coding harnesses every d
 
 ### 🐧 Linux, GNOME & Self-Hosted Utilities
 
+* 🟩 **[moss-pulse](https://github.com/DevTarlow/moss-pulse/)** — Local-first inference telemetry & lab bench for llama.cpp
 * 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** — Tiny GNOME Shell extension putting clean, clickable workspace boxes in your top bar.
 * 💸 **[price-track-buddy](https://github.com/DevTarlow/price-track-buddy)** — Floating GNOME Shell panel tracking API balances & spend across DeepSeek, OpenRouter, and custom endpoints.
 * ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** — Private, air-gapped desktop journal built on SQLite and OpenBMB MiniCPM (V 4.7, OCR 1.0, Jev). Self-healing handwriting OCR, grounded past-entry links, and zero cloud or telemetry.
