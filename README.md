@@ -26,7 +26,6 @@ const tarlow = {
   home: "Portland, OR — under the same stars 🌲",
   studio: "Moss AI Studio (one-man shop, 12+ years shipping)",
   buildingNow: [
-    "Marimo Bot — local desktop assistant where specialist bots share a folder & hand off work",
     "Moss Photo Studio — studio product photography for shops & makers.",
     "Local-first agents, harness plugins & Linux/GNOME utilities",
   ],
@@ -44,7 +43,6 @@ const tarlow = {
 | :--- | :--- | :--- |
 | **[Moss AI Studio](https://mossaistudio.com/)** | Solo AI studio building focused tools for makers and small teams. Shipping since 2014. | `Web Site` |
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
-| **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Desktop AI assistant (Linux) where specialist bots share a folder and hand work to each other — with persistent memory, scheduled jobs, and Recall search on local models. | `Desktop · TypeScript` |
 | **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by a local LLM on your own machine. | `Extension · Local AI` |
 | **[Handmade Checker](https://handmadechecker.com)** | Free Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
 
