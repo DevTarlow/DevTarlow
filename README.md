@@ -19,25 +19,6 @@
 
 ---
 
-### 🪵 At the Workbench
-
-```ts
-const tarlow = {
-  home: "Portland, OR — under the same stars 🌲",
-  studio: "Moss AI Studio (one-man shop, 12+ years shipping)",
-  buildingNow: [
-    "Marimo Bot - Calm, 100% local-first AI desk companion.",
-    "Moss Photo Studio — studio product photography for shops & makers.",
-    "Local-first agents, harness plugins & Linux/GNOME utilities",
-  ],
-  smallPractice: ["01 / Awareness", "02 / Patience", "03 / Health"],
-  offline: ["Camping", "Fishing", "Relaxing at the beach"],
-  ethos: "Build things that help people, not take away from them",
-};
-```
-
----
-
 ### 🚀 Flagship & Active Builds
 
 | Project | What it does | Stack / Home |
