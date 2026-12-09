@@ -27,6 +27,7 @@
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
 | **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by a local LLM on your own machine. | `Extension · Local AI` |
 | **[Handmade Checker](https://handmadechecker.com)** | Free Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
+| **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Calm, 100% local-first Tauri desktop companion tuned for MiniCPM5-15B-A2.5B with plain Markdown memory, skills, reminders, minimal MCP tools, and zero cloud bloat. | `Desktop App · Local AI` |
 
 ---
 
