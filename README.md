@@ -37,7 +37,7 @@ Sharp little quality-of-life tools for living inside AI coding harnesses every d
 * 🟢 **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** - Calm, 100% local-first AI desk companion tuned for MiniCPM5 with plain Markdown memory and minimal MCP tools. Building in public.
 * ⏳ **[hermes-chronos](https://github.com/DevTarlow/hermes-chronos)** - Time-travel filesystem checkpoints, autonomous rollback, and a scrubbable Desktop timeline for Hermes Agent.
 * 🖼️ **[dsh-background-swapper](https://github.com/DevTarlow/dsh-background-swapper)** - Put your own photo library behind the DeepSeek Harness UI with one-click balance control.
-* 🖼️ **[dsh-folder-organizer](https://github.com/DevTarlow/dsh-folder-organizer)** - A DeepSeek Harness plugin for organizing Workspaces and Sessions into nested, display-only folders.
+* 📁 **[dsh-folder-organizer](https://github.com/DevTarlow/dsh-folder-organizer)** - A DeepSeek Harness plugin for organizing Workspaces and Sessions into nested, display-only folders.
 * ☀️ **[dsh-peak-price-pal](https://github.com/DevTarlow/dsh-peak-price-pal)** - Live sun/moon indicator in the composer for DeepSeek off-peak half-rate windows, plus balance & daily spend.
 * 🔔 **[dsh-response-chime](https://github.com/DevTarlow/dsh-response-chime)** - Gentle chime when your agent finishes answering so you can stop babysitting the spinner.
 
