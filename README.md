@@ -4,9 +4,6 @@
 
 **Self-taught dev in Portland, Oregon · Shipping software since 2014**
 
-*Same builder. Same love of automation. A quieter, purer mindset about what the work is for.*  
-*Moss grows slow, doesn't need much, and covers ground steadily.*
-
 <br />
 
 [![Moss AI Studio](https://img.shields.io/badge/Moss_AI_Studio-mossaistudio.com-4A7C59?style=for-the-badge&logo=leaflet&logoColor=white)](https://mossaistudio.com)
