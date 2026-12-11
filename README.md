@@ -51,21 +51,6 @@ Sharp little quality-of-life tools for living inside AI coding harnesses every d
 
 ---
 
-### 🧰 Toolbox
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/GNOME_Shell-4A86CF?style=flat-square&logo=gnome&logoColor=white" alt="GNOME Shell" />
-  <img src="https://img.shields.io/badge/Chrome_Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Extensions" />
-  <img src="https://img.shields.io/badge/Local_LLMs-4A7C59?style=flat-square&logo=ollama&logoColor=white" alt="Local LLMs" />
-  <img src="https://img.shields.io/badge/Web_Audio_%26_Canvas-C05746?style=flat-square&logo=html5&logoColor=white" alt="Web Audio & Canvas" />
-</p>
-
----
-
 <details>
 <summary>📖 <strong>A look in the past — From modding consoles to Moss AI Studio (click to expand)</strong></summary>
 
