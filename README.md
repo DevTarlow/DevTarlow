@@ -67,10 +67,9 @@ Read the full story: **[About me on tarlow.space →](https://tarlow.space/about
 
 Open to **custom AI/automation builds** and **good conversations** with fellow builders.
 
-[![Email](https://img.shields.io/badge/Email-tarlow%40mossaistudio.com-4A7C59?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:tarlow@mossaistudio.com)
 [![Custom Builds](https://img.shields.io/badge/Custom_Builds-mossaistudio.com-C05746?style=for-the-badge&logo=probot&logoColor=white)](https://mossaistudio.com/#builds)
 [![About](https://img.shields.io/badge/Read_More-tarlow.space%2Fabout-2D3748?style=for-the-badge&logo=bookstack&logoColor=white)](https://tarlow.space/about/)
 
-<sub>Made with 💚 in Portland, OR · Under the same stars</sub>
+<sub>Made with 💚 in Portland, OR</sub>
 
 </div>
