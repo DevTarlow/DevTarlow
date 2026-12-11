@@ -20,9 +20,9 @@
 | **[Moss AI Studio](https://mossaistudio.com/)** | AI studio building practical AI tools and apps. Shipping since 2014. | `Web Site` |
 | **[My Blog](https://tarlow.space/)** | Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. | `Web Site` |
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
-| **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by a local LLM on your own machine. | `Extension · Local AI` |
-| **[Handmade Checker](https://handmadechecker.com)** | Free Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
-| **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Calm, 100% local-first Tauri desktop companion tuned for MiniCPM5-15B-A2.5B with plain Markdown memory, skills, reminders, minimal MCP tools, and zero cloud bloat. | `Desktop App · Local AI` |
+| **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by your local LLM. | `Extension · Local AI` |
+| **[Handmade Checker](https://handmadechecker.com)** | Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
+| **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Local-first Tauri desktop companion tuned for MiniCPM5-15B-A2.5B with plain Markdown memory, skills, reminders, minimal MCP tools. | `Desktop App · Local AI` |
 
 ---
 
@@ -30,7 +30,7 @@
 
 Little quality-of-life tools for living inside AI coding harnesses every day:
 
-* 🖼️ **[dsh-background-swapper](https://github.com/DevTarlow/dsh-background-swapper)** - Put your own photo library behind the DeepSeek Harness UI with one-click balance control.
+* 🖼️ **[dsh-background-swapper](https://github.com/DevTarlow/dsh-background-swapper)** - Customize your own backgrounds on the  DeepSeek Harness UI with one-click balance control.
 * 📁 **[dsh-folder-organizer](https://github.com/DevTarlow/dsh-folder-organizer)** - A DeepSeek Harness plugin for organizing Workspaces and Sessions into nested, display-only folders.
 * ☀️ **[dsh-peak-price-pal](https://github.com/DevTarlow/dsh-peak-price-pal)** - Live sun/moon indicator in the composer for DeepSeek off-peak half-rate windows, plus balance & daily spend.
 * 🔔 **[dsh-response-chime](https://github.com/DevTarlow/dsh-response-chime)** - Gentle chime when your agent finishes answering so you can stop babysitting the spinner.
@@ -39,7 +39,7 @@ Little quality-of-life tools for living inside AI coding harnesses every day:
 
 ### 🐧 Linux, GNOME & Self-Hosted Utilities
 
-* 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** — Tiny GNOME Shell extension putting clean, clickable workspace boxes in your top bar.
+* 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** — Tiny GNOME Shell extension which puts clickable workspace boxes in your top bar.
 * 💸 **[price-track-buddy](https://github.com/DevTarlow/price-track-buddy)** — Floating GNOME Shell panel tracking API balances & spend across DeepSeek, OpenRouter, and custom endpoints.
 * ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** — Private, air-gapped desktop journal built on SQLite and OpenBMB MiniCPM (V 4.7, OCR 1.0, Jev). Self-healing handwriting OCR, grounded past-entry links, and zero cloud or telemetry.
 
