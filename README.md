@@ -2,7 +2,7 @@
 
 # 🌿 Hey, I'm Tarlow
 
-**Solo developer in Portland, Oregon · Shipping software since 2014**
+**Self-taught dev in Portland, Oregon · Shipping software since 2014**
 
 *Same builder. Same love of automation. A quieter, purer mindset about what the work is for.*  
 *Moss grows slow, doesn't need much, and covers ground steadily.*
@@ -11,7 +11,6 @@
 
 [![Moss AI Studio](https://img.shields.io/badge/Moss_AI_Studio-mossaistudio.com-4A7C59?style=for-the-badge&logo=leaflet&logoColor=white)](https://mossaistudio.com)
 [![Journal](https://img.shields.io/badge/Workbench_Notes-tarlow.space-C05746?style=for-the-badge&logo=rss&logoColor=white)](https://tarlow.space)
-[![itch.io](https://img.shields.io/badge/Game_Toys-tarlow.itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://tarlow.itch.io)
 [![Bluesky](https://img.shields.io/badge/Bluesky-@mossaistudio-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/mossaistudio.bsky.social)
 [![X](https://img.shields.io/badge/X-@MossAIStudio-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MossAIStudio)
 
@@ -23,7 +22,7 @@
 
 | Project | What it does | Stack / Home |
 | :--- | :--- | :--- |
-| **[Moss AI Studio](https://mossaistudio.com/)** | Solo AI studio building practical AI tools and apps. Shipping since 2014. | `Web Site` |
+| **[Moss AI Studio](https://mossaistudio.com/)** | AI studio building practical AI tools and apps. Shipping since 2014. | `Web Site` |
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
 | **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by a local LLM on your own machine. | `Extension · Local AI` |
 | **[Handmade Checker](https://handmadechecker.com)** | Free Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
@@ -53,19 +52,6 @@ Sharp little quality-of-life tools for living inside AI coding harnesses every d
 
 ---
 
-### 🎮 Indie Game Dev Toybox (`itch.io` + Open Source)
-
-Because making tools for creators and game devs is half the fun:
-
-* ✨ **[Pixel Juice Studio](https://tarlow.itch.io/pixeljuice-studio)** — Single-file browser tool adding squash & stretch, hit flash, glow, and pixel particles to 2D sprites (exports PNG sprite sheets & GIFs).
-* 🗣️ **[BlipTalk Studio](https://github.com/DevTarlow/bliptalk-studio)** *([itch.io](https://tarlow.itch.io/bliptalk-studio))* — Turn typed text into retro dialogue blips and Animalese voices, exported straight to WAV.
-* 🔊 **[Crunchr](https://github.com/DevTarlow/crunchr)** *([itch.io](https://tarlow.itch.io/crunchr))* — Browser game SFX synthesizer with 18 sound types—tweak, layer, and export WAVs.
-* 📊 **[IndieGameScout](https://tarlow.itch.io/indiegamescout-itchio-stats-tracker)** — Local desktop app tracking any itch.io game's ratings, price, jam ranks, views, downloads, and earnings over time.
-* 🧩 **[Lotus Dashboard Creator](https://tarlow.itch.io/lotus-dashboard)** — 20-widget customizable workspace dashboard you arrange until it fits your brain.
-* 🧪 **[spooky-clicker](https://github.com/DevTarlow/spooky-clicker)** — Tap a cauldron, collect spooky items, trade for skulls.
-
----
-
 ### 🧰 Toolbox
 
 <p>
@@ -89,7 +75,7 @@ Because making tools for creators and game devs is half the fun:
 1. **Building came first:** Modding consoles and computers as a kid → mobile computer repair at 19 → web dev, SEO, and falling in love with automation (taking an annoying, repetitive task and making it disappear).
 2. **BoosterBots (2014–2019):** Built, sold, and solo-supported Windows automation tools for thousands of paying customers. Learned more about shipping real software than anything I've done since.
 3. **The break:** The tools worked, *that wasn't the problem.* I just didn't want to spend my life building software that fought the platforms it ran on. I sold the domain, stepped away completely, and spent years doing inner work—*a break from everything, not a vacation.*
-4. **The return:** In 2023–2024, AI tools finally caught up to the ideas sitting in my head. I shipped **Handmade Checker**, remembered how much I love building, and started **Moss AI Studio**—local-first, privacy-respecting software built with grounded intention.
+4. **The return:** In 2023–2024, AI tools finally caught up to the ideas sitting in my head. Then I dove back in and shipped **Handmade Checker** in 2026, remembered how much I love building, and started **Moss AI Studio**- building practical AI tools and apps.
 
 Read the full story: **[About me on tarlow.space →](https://tarlow.space/about/)** · **[The Story Behind Moss AI Studio →](https://mossaistudio.com/blog/the-story-behind-moss-ai-studio/)**
 
@@ -104,7 +90,7 @@ Read the full story: **[About me on tarlow.space →](https://tarlow.space/about
 When you use my software or hire me for a custom automation build, **you talk to the developer—always.**  
 No agency overhead, no account managers, no outsourced support. Just honest software built to remove friction.
 
-Open to **custom AI/automation builds** *(first call/consultation is free)* and **good conversations** with fellow builders.
+Open to **custom AI/automation builds** and **good conversations** with fellow builders.
 
 [![Email](https://img.shields.io/badge/Email-tarlow%40mossaistudio.com-4A7C59?style=for-the-badge&logo=minutemailer&logoColor=white)](mailto:tarlow@mossaistudio.com)
 [![Custom Builds](https://img.shields.io/badge/Custom_Builds-mossaistudio.com-C05746?style=for-the-badge&logo=probot&logoColor=white)](https://mossaistudio.com/#builds)
