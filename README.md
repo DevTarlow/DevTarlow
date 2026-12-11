@@ -2,7 +2,7 @@
 
 # 🌿 Hey, I'm Tarlow
 
-**Just a guy who likes to make stuff in Portland, Oregon · Shipping software since 2014**
+**Creative builder from Portland, Oregon · Shipping software since 2014**
 
 <br />
 
