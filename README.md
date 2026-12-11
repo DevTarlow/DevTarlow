@@ -11,8 +11,6 @@
 
 [![Moss AI Studio](https://img.shields.io/badge/Moss_AI_Studio-mossaistudio.com-4A7C59?style=for-the-badge&logo=leaflet&logoColor=white)](https://mossaistudio.com)
 [![Journal](https://img.shields.io/badge/Workbench_Notes-tarlow.space-C05746?style=for-the-badge&logo=rss&logoColor=white)](https://tarlow.space)
-[![Bluesky](https://img.shields.io/badge/Bluesky-@mossaistudio-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/mossaistudio.bsky.social)
-[![X](https://img.shields.io/badge/X-@MossAIStudio-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MossAIStudio)
 
 </div>
 
