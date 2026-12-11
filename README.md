@@ -23,6 +23,7 @@
 | Project | What it does | Stack / Home |
 | :--- | :--- | :--- |
 | **[Moss AI Studio](https://mossaistudio.com/)** | AI studio building practical AI tools and apps. Shipping since 2014. | `Web Site` |
+| **[My Blog](https://tarlow.space/)** | Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. | `Web Site` |
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
 | **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by a local LLM on your own machine. | `Extension · Local AI` |
 | **[Handmade Checker](https://handmadechecker.com)** | Free Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
