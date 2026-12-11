@@ -20,13 +20,12 @@
 | **[Moss AI Studio](https://mossaistudio.com/)** | AI studio building practical AI tools and apps. Shipping since 2014. | `Web Site` |
 | **[My Blog](https://tarlow.space/)** | Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. | `Web Site` |
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
-| **[X Buddy](https://github.com/DevTarlow/xbuddy)** | Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by your local LLM. | `Extension · Local AI` |
 | **[Handmade Checker](https://handmadechecker.com)** | Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
 | **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Local-first Tauri desktop companion tuned for MiniCPM5-15B-A2.5B with plain Markdown memory, skills, reminders, minimal MCP tools. | `Desktop App · Local AI` |
 
 ---
 
-### 🤖 Agent & Harness Plugins
+### 🤖 Agent, Harness Plugins, & AI Tools
 
 Little quality-of-life tools for living inside AI coding harnesses every day:
 
@@ -34,6 +33,7 @@ Little quality-of-life tools for living inside AI coding harnesses every day:
 * 📁 **[dsh-folder-organizer](https://github.com/DevTarlow/dsh-folder-organizer)** - A DeepSeek Harness plugin for organizing Workspaces and Sessions into nested, display-only folders.
 * ☀️ **[dsh-peak-price-pal](https://github.com/DevTarlow/dsh-peak-price-pal)** - Live sun/moon indicator in the composer for DeepSeek off-peak half-rate windows, plus balance & daily spend.
 * 🔔 **[dsh-response-chime](https://github.com/DevTarlow/dsh-response-chime)** - Gentle chime when your agent finishes answering so you can stop babysitting the spinner.
+* 👥 **[X Buddy](https://github.com/DevTarlow/xbuddy)** - Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by your local LLM.
 
 ---
 
