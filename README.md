@@ -31,7 +31,6 @@
 Sharp little quality-of-life tools for living inside AI coding harnesses every day:
 
 * 🟢 **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** - Calm, 100% local-first AI desk companion tuned for MiniCPM5 with plain Markdown memory and minimal MCP tools. Building in public.
-* ⏳ **[hermes-chronos](https://github.com/DevTarlow/hermes-chronos)** - Time-travel filesystem checkpoints, autonomous rollback, and a scrubbable Desktop timeline for Hermes Agent.
 * 🖼️ **[dsh-background-swapper](https://github.com/DevTarlow/dsh-background-swapper)** - Put your own photo library behind the DeepSeek Harness UI with one-click balance control.
 * 📁 **[dsh-folder-organizer](https://github.com/DevTarlow/dsh-folder-organizer)** - A DeepSeek Harness plugin for organizing Workspaces and Sessions into nested, display-only folders.
 * ☀️ **[dsh-peak-price-pal](https://github.com/DevTarlow/dsh-peak-price-pal)** - Live sun/moon indicator in the composer for DeepSeek off-peak half-rate windows, plus balance & daily spend.
@@ -41,7 +40,6 @@ Sharp little quality-of-life tools for living inside AI coding harnesses every d
 
 ### 🐧 Linux, GNOME & Self-Hosted Utilities
 
-* 📈 **[moss-pulse](https://github.com/DevTarlow/moss-pulse/)** — Local-first inference telemetry & lab bench for llama.cpp
 * 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** — Tiny GNOME Shell extension putting clean, clickable workspace boxes in your top bar.
 * 💸 **[price-track-buddy](https://github.com/DevTarlow/price-track-buddy)** — Floating GNOME Shell panel tracking API balances & spend across DeepSeek, OpenRouter, and custom endpoints.
 * ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** — Private, air-gapped desktop journal built on SQLite and OpenBMB MiniCPM (V 4.7, OCR 1.0, Jev). Self-healing handwriting OCR, grounded past-entry links, and zero cloud or telemetry.
@@ -67,9 +65,6 @@ Read the full story: **[About me on tarlow.space →](https://tarlow.space/about
 <div align="center">
 
 ### 🤝 Custom Builds & Good Conversations
-
-When you use my software or hire me for a custom automation build, **you talk to the developer—always.**  
-No agency overhead, no account managers, no outsourced support. Just honest software built to remove friction.
 
 Open to **custom AI/automation builds** and **good conversations** with fellow builders.
 
