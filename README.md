@@ -2,7 +2,7 @@
 
 # 🌿 Hey, I'm Tarlow
 
-**Self-taught dev in Portland, Oregon · Shipping software since 2014**
+**Just a guy who likes to make stuff in Portland, Oregon · Shipping software since 2014**
 
 <br />
 
@@ -28,7 +28,7 @@
 
 ### 🤖 Agent & Harness Plugins
 
-Sharp little quality-of-life tools for living inside AI coding harnesses every day:
+Little quality-of-life tools for living inside AI coding harnesses every day:
 
 * 🖼️ **[dsh-background-swapper](https://github.com/DevTarlow/dsh-background-swapper)** - Put your own photo library behind the DeepSeek Harness UI with one-click balance control.
 * 📁 **[dsh-folder-organizer](https://github.com/DevTarlow/dsh-folder-organizer)** - A DeepSeek Harness plugin for organizing Workspaces and Sessions into nested, display-only folders.
