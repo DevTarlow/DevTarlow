@@ -21,7 +21,8 @@
 | **[My Blog](https://tarlow.space/)** | Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. | `Web Site` |
 | **[Moss Photo Studio](https://mossphotostudio.com/)** | Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo. | `Web App` |
 | **[Handmade Checker](https://handmadechecker.com)** | Chrome extension that checks any Etsy listing for AI-generated photos in one click. | `Chrome Extension` |
-| **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Local-first Tauri desktop companion tuned for MiniCPM5-15B-A2.5B with plain Markdown memory, skills, reminders, minimal MCP tools. | `Desktop App · Local AI` |
+| **[Marimo Bot](https://github.com/DevTarlow/marimo-bot)** | Local-first Tauri desktop AI companion tuned for MiniCPM5-15B-A2.5B with plain Markdown memory, skills, reminders, minimal MCP tools. | `Desktop App · Local AI` |
+| **[Moss Agent](https://github.com/DevTarlow/moss-agent)** | Local-first desktop AI agent for open-weight models with specialist bots, Team Rooms, Space-confined tools, undo checkpoints, and lightweight plugins. | `Desktop App · Local AI` |
 
 ---
 
