@@ -35,6 +35,7 @@ Little quality-of-life tools for living inside AI coding harnesses every day:
 * ☀️ **[dsh-peak-price-pal](https://github.com/DevTarlow/dsh-peak-price-pal)** - Live sun/moon indicator in the composer for DeepSeek off-peak half-rate windows, plus balance & daily spend.
 * 🔔 **[dsh-response-chime](https://github.com/DevTarlow/dsh-response-chime)** - Gentle chime when your agent finishes answering so you can stop babysitting the spinner.
 * 👥 **[X Buddy](https://github.com/DevTarlow/xbuddy)** - Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by your local LLM.
+* 🪨 **[Pebble Image Studio](https://github.com/DevTarlow/pebble-image-studio)** - Local-first desktop studio for generating and editing images with Qwen-Image 2.1
 
 ---
 
