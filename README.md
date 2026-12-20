@@ -15,10 +15,9 @@
 
 ### 🚀 Personal Sites
 
-| Project | What it does | Stack / Home |
-| :--- | :--- | :--- |
-| **[Moss AI Studio](https://mossaistudio.com/)** | AI studio building practical AI tools and apps. Shipping since 2014. | `Web Site` |
-| **[My Blog](https://tarlow.space/)** | Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. | `Web Site` |
+
+* ✨ **[Moss AI Studio](https://mossaistudio.com/)** | AI studio building practical AI tools and apps. Shipping since 2014.
+* 📖 **[My Blog](https://tarlow.space/)** | Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. 
 
 ---
 
