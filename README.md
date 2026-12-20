@@ -16,7 +16,7 @@
 ### 🚀 Personal Sites
 
 
-* ✨ **[Moss AI Studio](https://mossaistudio.com/)** - AI studio building practical AI tools and apps. Shipping since 2014.
+* ✨ **[Moss AI Studio](https://mossaistudio.com/)** - AI studio building practical AI tools and apps.
 * 📖 **[My Blog](https://tarlow.space/)** - Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. 
 
 ---
