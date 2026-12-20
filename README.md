@@ -16,8 +16,8 @@
 ### 🚀 Personal Sites
 
 
-* ✨ **[Moss AI Studio](https://mossaistudio.com/)** | AI studio building practical AI tools and apps. Shipping since 2014.
-* 📖 **[My Blog](https://tarlow.space/)** | Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. 
+* ✨ **[Moss AI Studio](https://mossaistudio.com/)** - AI studio building practical AI tools and apps. Shipping since 2014.
+* 📖 **[My Blog](https://tarlow.space/)** - Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. 
 
 ---
 
@@ -38,9 +38,9 @@
 
 ### 🐧 Linux, GNOME & Self-Hosted Utilities
 
-* 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** — Tiny GNOME Shell extension which puts clickable workspace boxes in your top bar.
-* 💸 **[price-track-buddy](https://github.com/DevTarlow/price-track-buddy)** — Floating GNOME Shell panel tracking API balances & spend across DeepSeek, OpenRouter, and custom endpoints.
-* ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** — Private, air-gapped desktop journal built on SQLite and OpenBMB MiniCPM (V 4.7, OCR 1.0, Jev). Self-healing handwriting OCR, grounded past-entry links, and zero cloud or telemetry.
+* 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** - Tiny GNOME Shell extension which puts clickable workspace boxes in your top bar.
+* 💸 **[price-track-buddy](https://github.com/DevTarlow/price-track-buddy)** - Floating GNOME Shell panel tracking API balances & spend across DeepSeek, OpenRouter, and custom endpoints.
+* ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** - Private, air-gapped desktop journal built on SQLite and OpenBMB MiniCPM (V 4.7, OCR 1.0, Jev). Self-healing handwriting OCR, grounded past-entry links, and zero cloud or telemetry.
 * 🪨 **[Pebble Image Studio](https://github.com/DevTarlow/pebble-image-studio)** - Local-first desktop studio for generating and editing images with Qwen-Image 2.1
 * 👥 **[X Buddy](https://github.com/DevTarlow/xbuddy)** - Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by your local LLM.
 
