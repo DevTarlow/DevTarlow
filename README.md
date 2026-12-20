@@ -26,12 +26,12 @@
 
 * 🌱 **[Moss Agent](https://github.com/DevTarlow/moss-agent)** - Local-first desktop AI agent for open-weight models with specialist bots, Team Rooms, Space-confined tools, undo checkpoints, and lightweight plugins.
 * 🟢 **[My Marimo](https://github.com/DevTarlow/my-marimo)** - Calm, 100% local-first desktop companion tuned for OpenBMB MiniCPM5-2B with Markdown memory, MCP tools, reminders, and a Tauri v2 Mini Jar mode.
+* 📸 **[Moss Photo Studio](https://mossphotostudio.com/)** - Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo.
+* 🔍 **[Handmade Checker](https://handmadechecker.com)** - Chrome extension that checks any Etsy listing for AI-generated photos in one click.
 * 🖼️ **[dsh-background-swapper](https://github.com/DevTarlow/dsh-background-swapper)** - Customize your own backgrounds on the  DeepSeek Harness UI with one-click balance control.
 * 📁 **[dsh-folder-organizer](https://github.com/DevTarlow/dsh-folder-organizer)** - A DeepSeek Harness plugin for organizing Workspaces and Sessions into nested, display-only folders.
 * ☀️ **[dsh-peak-price-pal](https://github.com/DevTarlow/dsh-peak-price-pal)** - Live sun/moon indicator in the composer for DeepSeek off-peak half-rate windows, plus balance & daily spend.
 * 🔔 **[dsh-response-chime](https://github.com/DevTarlow/dsh-response-chime)** - Gentle chime when your agent finishes answering so you can stop babysitting the spinner.
-* 🔍 **[Handmade Checker](https://handmadechecker.com)** - Chrome extension that checks any Etsy listing for AI-generated photos in one click.
-* 📸 **[Moss Photo Studio](https://mossphotostudio.com/)** - Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo.
 
 
 ---
