@@ -13,22 +13,25 @@
 
 ---
 
-### 🚀 Personal Sites
-
+### 🚀 Flagship Active Builds
 
 * ✨ **[Moss AI Studio](https://mossaistudio.com/)** - AI studio building practical AI tools and apps.
 * 📖 **[My Blog](https://tarlow.space/)** - Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. 
+* 🌱 **[Moss Agent](https://github.com/DevTarlow/moss-agent)** - Local-first desktop AI agent for open-weight models with specialist bots, Team Rooms, Space-confined tools, undo checkpoints, and lightweight plugins.
+* 🟢 **[My Marimo](https://github.com/DevTarlow/my-marimo)** - Calm, 100% local-first desktop companion tuned for OpenBMB MiniCPM5-2B with Markdown memory, MCP tools, reminders, and a Tauri v2 Mini Jar mode.
+* 📸 **[Moss Photo Studio](https://mossphotostudio.com/)** - Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo.
+* 🌿 **[Moss Pulse](https://github.com/DevTarlow/moss-pulse)** - Local-first inference telemetry & lab bench for llama.cpp - live GPU/system stats, exact tok/s & TTFT, streaming reasoning/code view, and SQLite baseline comparisons.
+* 🔍 **[Handmade Checker](https://handmadechecker.com)** - Chrome extension that checks any Etsy listing for AI-generated photos in one click.
+* ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** - A private, offline desktop journal running local MiniCPM models. It reads photos of handwritten pages, helps you reflect on entries, and links past pages with verified quotes.
+* 🪨 **[Pebble Image Studio](https://github.com/DevTarlow/pebble-image-studio)** - Local-first desktop studio for generating and editing images with Qwen-Image 2.1
 
 ---
 
 ### 🤖 Agent, Harness Plugins, & AI Tools
 
 
-* 🌱 **[Moss Agent](https://github.com/DevTarlow/moss-agent)** - Local-first desktop AI agent for open-weight models with specialist bots, Team Rooms, Space-confined tools, undo checkpoints, and lightweight plugins.
-* 🟢 **[My Marimo](https://github.com/DevTarlow/my-marimo)** - Calm, 100% local-first desktop companion tuned for OpenBMB MiniCPM5-2B with Markdown memory, MCP tools, reminders, and a Tauri v2 Mini Jar mode.
-* 📸 **[Moss Photo Studio](https://mossphotostudio.com/)** - Studio product photography for shops & makers. Restage, edit, or build a full listing set from one photo.
-* 🌿 **[Moss Pulse](https://github.com/DevTarlow/moss-pulse)** - Local-first inference telemetry & lab bench for llama.cpp - live GPU/system stats, exact tok/s & TTFT, streaming reasoning/code view, and SQLite baseline comparisons.
-* 🔍 **[Handmade Checker](https://handmadechecker.com)** - Chrome extension that checks any Etsy listing for AI-generated photos in one click.
+
+
 * 🖼️ **[dsh-background-swapper](https://github.com/DevTarlow/dsh-background-swapper)** - Customize your own backgrounds on the  DeepSeek Harness UI with one-click balance control.
 * 📁 **[dsh-folder-organizer](https://github.com/DevTarlow/dsh-folder-organizer)** - A DeepSeek Harness plugin for organizing Workspaces and Sessions into nested, display-only folders.
 * ☀️ **[dsh-peak-price-pal](https://github.com/DevTarlow/dsh-peak-price-pal)** - Live sun/moon indicator in the composer for DeepSeek off-peak half-rate windows, plus balance & daily spend.
@@ -41,8 +44,6 @@
 
 * 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** - Tiny GNOME Shell extension which puts clickable workspace boxes in your top bar.
 * 💸 **[price-track-buddy](https://github.com/DevTarlow/price-track-buddy)** - Floating GNOME Shell panel tracking API balances & spend across DeepSeek, OpenRouter, and custom endpoints.
-* ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** - A private, offline desktop journal running local MiniCPM models. It reads photos of handwritten pages, helps you reflect on entries, and links past pages with verified quotes.
-* 🪨 **[Pebble Image Studio](https://github.com/DevTarlow/pebble-image-studio)** - Local-first desktop studio for generating and editing images with Qwen-Image 2.1
 * 👥 **[X Buddy](https://github.com/DevTarlow/xbuddy)** - Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by your local LLM.
 
 ---
