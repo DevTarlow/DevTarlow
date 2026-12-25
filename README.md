@@ -23,6 +23,7 @@
 * 🌿 **[Moss Pulse](https://github.com/DevTarlow/moss-pulse)** - Local-first inference telemetry & lab bench for llama.cpp - live GPU/system stats, exact tok/s & TTFT, streaming reasoning/code view, and SQLite baseline comparisons.
 * 🔍 **[Handmade Checker](https://handmadechecker.com)** - Chrome extension that checks any Etsy listing for AI-generated photos in one click.
 * ✍️ **[lichen-journal](https://github.com/DevTarlow/lichen-journal)** - A private, offline desktop journal running local MiniCPM models. It reads photos of handwritten pages, helps you reflect on entries, and links past pages with verified quotes.
+* 👥 **[X Buddy](https://github.com/DevTarlow/xbuddy)** - Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by your local LLM.
 * 🪨 **[Pebble Image Studio](https://github.com/DevTarlow/pebble-image-studio)** - Local-first desktop studio for generating and editing images with Qwen-Image 2.1
 
 ---
@@ -44,7 +45,6 @@
 
 * 🟩 **[minimal-workspace-switcher](https://github.com/DevTarlow/minimal-workspace-switcher)** - Tiny GNOME Shell extension which puts clickable workspace boxes in your top bar.
 * 💸 **[price-track-buddy](https://github.com/DevTarlow/price-track-buddy)** - Floating GNOME Shell panel tracking API balances & spend across DeepSeek, OpenRouter, and custom endpoints.
-* 👥 **[X Buddy](https://github.com/DevTarlow/xbuddy)** - Chrome extension for keyword glow, negative feed filtering, and AI reply drafts on X — powered by your local LLM.
 
 ---
 
