@@ -13,7 +13,7 @@
 
 ---
 
-### 🚀 Flagship Active Builds
+### 🚀 Core Active Projects
 
 * ✨ **[Moss AI Studio](https://mossaistudio.com/)** - AI studio building practical AI tools and apps.
 * 📖 **[My Blog](https://tarlow.space/)** - Local-first software, web apps, AI agents, and experiments. This is where I keep the notes. 
