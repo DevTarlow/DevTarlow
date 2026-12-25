@@ -28,7 +28,7 @@
 
 ---
 
-### 🤖 Harness Plugins
+### 🔌 Harness Plugins
 
 
 
