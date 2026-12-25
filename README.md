@@ -28,7 +28,7 @@
 
 ---
 
-### 🤖 Agent, Harness Plugins, & AI Tools
+### 🤖 Harness Plugins
 
 
 
