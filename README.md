@@ -68,7 +68,7 @@ Read the full story: **[About me on tarlow.space →](https://tarlow.space/about
 
 ### 🤝 Custom Builds & Good Conversations
 
-Open to **custom AI/automation builds** and **good conversations** with fellow builders and thinkers.
+Open to **custom builds** and **good conversations** with fellow builders and thinkers.
 
 [![Custom Builds](https://img.shields.io/badge/Custom_Builds-mossaistudio.com-C05746?style=for-the-badge&logo=probot&logoColor=white)](https://mossaistudio.com/#builds)
 [![About](https://img.shields.io/badge/Read_More-tarlow.space%2Fabout-2D3748?style=for-the-badge&logo=bookstack&logoColor=white)](https://tarlow.space/about/)
